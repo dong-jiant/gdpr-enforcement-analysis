@@ -1,0 +1,36 @@
+{
+  "input_sha256": "3c1b37a67ebf05504f4247ee15efa58896be7a6d4ed413f3a922f7b9507e9366",
+  "input_records": 40,
+  "analyzed_records": 40,
+  "exact_duplicate_input_rows": 0,
+  "year_min": 2019,
+  "year_max": 2024,
+  "total_eur": 3634186000.0,
+  "median_eur": 9000000.0,
+  "regression": {
+    "full_sample_r2": 0.004919018533232955,
+    "slope_log10_eur_per_year": 0.04504718630547921,
+    "intercept": -84.04129046224492,
+    "train_n": 34,
+    "test_n": 6,
+    "train_r2": 0.044153746253541515,
+    "test_r2": -0.6310780887321861
+  },
+  "welch_two_sided": {
+    "early_n": 28,
+    "late_n": 12,
+    "early_mean_log10": 7.0276962045113525,
+    "late_mean_log10": 7.026134031371818,
+    "t": 0.004197840857494879,
+    "df": 16.966657170288208,
+    "p": 0.9966995805636318,
+    "ci95_early_minus_late_log10": [
+      -0.7836964410138716,
+      0.7868207872929407
+    ]
+  },
+  "pca_explained_variance_ratio": [
+    0.5350678575523041,
+    0.46493214244769593
+  ]
+}
