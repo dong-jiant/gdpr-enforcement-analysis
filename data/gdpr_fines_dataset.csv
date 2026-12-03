@@ -1,0 +1,41 @@
+Date,Year,Country,Regulator,Company_or_Entity,Violation_Short,Fine_Amount,Currency,Source_URL
+11/14/2024,2024,France,CNIL,ORANGE,Advertisements inserted among emails without valid consent,50000000,EUR,https://www.cnil.fr/en/advertisements-inserted-among-emails-orange-fined-eu50-million
+9/27/2024,2024,Ireland,DPC,Meta Platforms Ireland,Stored some user passwords in plaintext (legacy),91000000,EUR,https://www.reuters.com/technology/eu-privacy-regulator-fines-meta-91-million-euros-over-password-storage-2024-09-27/
+9/5/2024,2024,France,CNIL,CEGEDIM SANTÉ,Unauthorised processing of health data,800000,EUR,https://www.cnil.fr/en/health-data-cegedim-sante-fined-eu800000
+4/4/2024,2024,France,CNIL,HUBSIDE.STORE,Prospecting using brokered data without valid consent,525000,EUR,https://www.cnil.fr/en/commercial-prospecting-hubsidestore-fined-eu525000
+3/21/2024,2024,Finland,Data Protection Ombudsman,Verkkokauppa.com,Undefined retention; mandatory account to purchase,856000,EUR,https://iapp.org/news/b/finlands-dpa-fines-online-retailer-for-data-retention-compliance-issues
+1/23/2024,2024,France,CNIL,Amazon France Logistique,Overly intrusive employee monitoring / scanner tracking,32000000,EUR,https://www.cnil.fr/en/employee-monitoring-cnil-fined-amazon-france-logistique-eu32-million
+12/29/2023,2023,France,CNIL,Yahoo EMEA Limited,Cookies without consent; withdrawal difficulties,10000000,EUR,https://www.cnil.fr/en/cookies-cnil-fined-yahoo-eu10-million
+9/15/2023,2023,Ireland,DPC,TikTok Technology Limited,"Children’s data, default settings and transparency issues",345000000,EUR,https://www.dataprotection.ie/en/news-media/press-releases/data-protection-commission-publishes-2023-annual-report
+6/13/2023,2023,Sweden,IMY,Spotify AB,Transparency about personal data access rights,5000000,EUR,https://www.imy.se/en/news/imy-issues-an-administrative-fine-of-sek-58-million-against-spotify-for-shortcomings-in-transparency/
+5/22/2023,2023,Ireland,DPC,Meta Platforms Ireland,Unlawful EU–US data transfers (SCCs/Chapter V),1200000000,EUR,https://www.dataprotection.ie/en/news-media/press-releases/Data-Protection-Commission-announces-conclusion-of-inquiry-into-Meta-Ireland
+5/17/2023,2023,France,CNIL,Doctissimo,Health data & cookies without valid consent; retention issues,380000,EUR,https://www.edpb.europa.eu/news/national-news/2023/health-data-and-use-cookies-french-sa-fines-doctissimo_en
+1/12/2023,2023,France,CNIL,TikTok,Cookie consent flow lacked 'reject all' and clarity,5000000,EUR,https://techcrunch.com/2023/01/12/tiktok-cnil-cookie-fine/
+12/29/2022,2022,France,CNIL,Apple Distribution International,Personalized ads without valid prior consent (App Store),8000000,EUR,https://www.reuters.com/technology/french-privacy-watchdog-fines-apple-over-personalised-ads-2023-01-04/
+12/22/2022,2022,France,CNIL,Microsoft (Bing),Cookie consent violations (no easy refuse),60000000,EUR,https://www.france24.com/en/technology/20221222-france-fines-microsoft-60-million-euros-over-imposing-ad-cookies-on-users
+11/10/2022,2022,France,CNIL,Discord Inc.,"Data retention, weak passwords, DPIA/security shortcomings",800000,EUR,https://www.edpb.europa.eu/news/national-news/2023/french-sa-fines-discord-eur-800000_en
+10/20/2022,2022,France,CNIL,Clearview AI,Unlawful biometric scraping; non-compliance with orders,20000000,EUR,https://www.cnil.fr/en/clearview-ai-sanctioned-20-million-euros
+9/15/2022,2022,Ireland,DPC,Instagram (Meta),Children’s data on business accounts (transparency/DP by design),405000000,EUR,https://www.reuters.com/technology/irish-regulator-fines-instagram-400-million-over-chidrens-data-2022-09-05/
+7/13/2022,2022,Greece,Hellenic DPA,Clearview AI,Unlawful processing of biometric data; non-compliance,20000000,EUR,https://www.edpb.europa.eu/news/national-news/2022/hellenic-dpa-fines-clearview-ai-20-million-euros_en
+4/7/2022,2022,Netherlands,AP,Tax and Customs Administration (Belastingdienst),Illegal blacklist 'FSV' and unlawful processing,3700000,EUR,https://www.edpb.europa.eu/news/national-news/2022/tax-administration-fined-fraud-black-list_en
+3/9/2022,2022,Italy,Garante,Clearview AI,Unlawful biometric scraping; data subject rights violated,20000000,EUR,https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9751078
+12/31/2021,2021,France,CNIL,Google (Google LLC/Google Ireland),Cookie consent mechanisms non-compliant,150000000,EUR,https://www.cnil.fr/en/cookies-google-ordered-pay-150-million-euros
+12/31/2021,2021,France,CNIL,Facebook (Meta Platforms Ireland),Cookie consent mechanisms non-compliant,60000000,EUR,https://www.cnil.fr/en/cookies-facebook-ordered-pay-60-million-euros
+12/15/2021,2021,Norway,Datatilsynet,Grindr LLC,Illegal sharing of personal data with advertising partners,6500000,EUR,https://www.datatilsynet.no/en/news/2021/Grindr-fined-NOK-65-million/
+9/2/2021,2021,Ireland,DPC,WhatsApp Ireland Ltd.,Transparency obligations infringements,225000000,EUR,https://en.wikipedia.org/wiki/GDPR_fines_and_notices?utm_source
+7/22/2021,2021,Netherlands,AP,TikTok,Children’s privacy; privacy notice not in Dutch,750000,EUR,https://www.edpb.europa.eu/news/national-news/2021/dutch-dpa-tiktok-fined-violating-childrens-privacy_en
+7/16/2021,2021,Luxembourg,CNPD,Amazon Europe Core S.à r.l.,Targeted advertising processing infringements,746000000,EUR,https://www.enforcementtracker.com/ETid-601
+3/11/2021,2021,Spain,AEPD,BBVA,Transparency and consent shortcomings,5000000,EUR,https://www.aepd.es/en/press-and-communication/press-releases/aepd-fines-bbva-5-million-euros
+1/12/2021,2021,Netherlands,AP,Booking.com,Late breach notification to authority,475000,EUR,https://autoriteitpersoonsgegevens.nl/en/news/ap-imposes-fine-475000-bookingcom
+1/11/2021,2021,Spain,AEPD,CaixaBank,Insufficient transparency/consent policy,6000000,EUR,https://www.aepd.es/en/press-and-communication/press-releases/aepd-fines-caixabank-6-million-euros
+11/26/2020,2020,France,CNIL,Carrefour France / Carrefour Banque,GDPR and cookie violations incl. excessive retention,3050000,EUR,https://www.reuters.com/business/french-watchdog-fines-carrefour-3-mln-euros-privacy-rule-breaches-2020-11-26/
+11/12/2020,2020,Italy,Garante,Vodafone Italia S.p.A.,Spam marketing; inadequate controls of partner networks,12250000,EUR,https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9469673
+10/29/2020,2020,Austria,DSB,A1 Telekom Austria,Data security and access issues,1800000,EUR,https://www.enforcementtracker.com/ETid-469
+10/1/2020,2020,Germany,Hamburg DPA,H&M Hennes & Mauritz Online Shop A.B. & Co KG,Excessive employee data processing at service centre,35300000,EUR,https://www.enforcementtracker.com/ETid-455
+9/28/2020,2020,Belgium,APD/GBA,Proximus,Unlawful direct marketing and consent,500000,EUR,https://www.autoriteprotectiondonnees.be
+7/13/2020,2020,Italy,Garante,Wind Tre S.p.A.,Unsolicited marketing and consent issues,16700000,EUR,https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/9356568
+5/11/2020,2020,Denmark,Datatilsynet (DK),IDdesign A/S (ILVA),Insufficient deletion policies; storage limitation,1600000,EUR,https://www.enforcementtracker.com/ETid-396
+3/11/2020,2020,Sweden,IMY,Google LLC,Failure to comply with right to be forgotten orders,7000000,EUR,https://www.edpb.europa.eu/news/national-news/2020/swedish-data-protection-authority-imposes-administrative-fine-google_en
+1/15/2020,2020,Italy,Garante,TIM S.p.A.,Aggressive telemarketing; consent and transparency failures,27800000,EUR,https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/9256486
+7/8/2019,2019,Portugal,CNPD (Portugal),Hospital do Barreiro (CHBM),Excessive access rights to patient data,400000,EUR,https://www.enforcementtracker.com/ETid-140
+1/21/2019,2019,France,CNIL,Google LLC,Insufficient transparency and valid consent for ads personalization,50000000,EUR,https://www.cnil.fr/en/cnils-restricted-committee-imposes-financial-penalty-50-million-euros-against-google-llc
